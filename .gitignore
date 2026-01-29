@@ -1,0 +1,6 @@
+/target
+
+# Editor
+.idea/
+.vscode/
+audio.mp3
